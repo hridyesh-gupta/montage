@@ -11,6 +11,10 @@ workflow that adapts to the conventions of all groups.
 - [montage on Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Montage)
 - [montage on Phabricator](https://phabricator.wikimedia.org/project/view/2287/)
 
+## Development Setup
+
+For instructions on how to set up the project for development, please refer to [dev.md](dev.md).
+
 ## Testing
 
 `pip install tox` into your virtualenv, then `tox`.
